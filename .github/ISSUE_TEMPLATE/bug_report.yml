@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in GetCustomers does not work as documented.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not paste your license key, order details, customer data or private brand files.
+        For orders, invoices and license resets, email support@getcustomershq.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: GetCustomers version
+      description: The output of `getcustomers version`.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS and Node.js versions
+      placeholder: "macOS 26.2, Node.js 22.13.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options:
+        - Claude Code (CLI)
+        - Claude Code (desktop app)
+        - Codex (CLI)
+        - Codex (app)
+        - Other MCP client (untested)
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of getcustomers doctor
+      description: Run `getcustomers doctor` and paste the result. Remove anything private first.
+      render: text
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you asked your agent or ran, what you expected, and what happened instead.
+    validations:
+      required: true

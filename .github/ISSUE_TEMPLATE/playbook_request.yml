@@ -1,0 +1,29 @@
+name: Playbook request
+description: Suggest a playbook, a channel or a document type your agent should be able to write.
+title: "[Playbook request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The current catalog is in docs/playbooks.md. Check there first, then tell us what is missing.
+        This repository is public, so describe the work without private brand details.
+  - type: input
+    id: channel
+    attributes:
+      label: Channel or marketing area
+      placeholder: "For example: Klaviyo flows, Google Business Profile posts, Amazon listing images"
+    validations:
+      required: true
+  - type: textarea
+    id: document
+    attributes:
+      label: The document you need
+      description: What should your agent write, and what decision does it help you make?
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: What you would give your agent
+      description: The files, exports or MCP servers you have for this work, for example a CSV export or a connected ads account.

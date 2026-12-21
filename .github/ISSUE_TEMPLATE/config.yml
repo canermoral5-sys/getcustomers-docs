@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Orders, invoices, downloads and license resets
+    url: https://getcustomershq.com/support/
+    about: Email support@getcustomershq.com from the address you used at checkout. Do not post order or license details here.
+  - name: Install guide and troubleshooting
+    url: https://getcustomershq.com/install/
+    about: Requirements, what the installer does, every command, and what to do when something goes wrong.
