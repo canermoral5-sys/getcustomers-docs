@@ -2,6 +2,32 @@
 
 Updates for every 1.x release are included with your license. To update, run `getcustomers update`, or use the update notice in the workspace. Your brands, files, outputs, license and agent connections stay as they are.
 
+## 1.3.1 (28 December 2026)
+
+New demo brand: Solara Naturals, a fictional vitamin C serum brand, replaces Tidewell. Its sample files, five finished documents and brand profile are new.
+
+- The sample Meta export now reads more like a real account: nine prospecting ads, three worth keeping and six to leave out, and a brief that explains why.
+- The demo workspace changes by itself the first time you open this version. If you started a run or saved a document in the old Tidewell demo, that workspace stays.
+- Playbooks, tools and commands are the same as in 1.3.0.
+
+## 1.3.0 (28 December 2026)
+
+New: 31 playbooks. The catalog grows from 58 to 89 playbooks and from 44 to 46 channels (display and programmatic, live shopping).
+
+- Paid ads: search terms review, ad account audit, display and programmatic plan.
+- Organic social: Instagram, TikTok and X content plans, a plan for your own podcast, and one long piece turned into many.
+- Creative and video: a video edit brief from raw footage, and a claims check before an ad or page goes out.
+- SEO and AI search: technical SEO audit, and whether AI crawlers and agents can read and use your site.
+- CRO: the page through one buyer's eyes, and a quarter of experiments.
+- Positioning: pricing plan, offer and lead magnet, brand guidelines, localization for one new market.
+- Research: a trend scan that ends in act, watch or ignore.
+- B2B sales: discovery call, demo and proof of concept, deal review, proposal, pipeline review.
+- Retention and support: account growth plan, returns and refunds plan, support reply library.
+- Commerce: cross-border launch with landed cost per order, and live shopping.
+- PR and community: developer community plan, expert book plan.
+
+Updated: 37 earlier playbooks have new steps, checks and links to the new ones. Nothing was removed, and your earlier runs keep working. "If this happens" now ends 39 playbooks.
+
 ## 1.2.0 (20 December 2026)
 
 New: six Meta playbooks for running an ad account week to week.

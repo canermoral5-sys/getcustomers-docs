@@ -6,7 +6,7 @@ This repository is the public documentation: the install guide, the MCP tool ref
 
 ## What you get
 
-- **58 playbooks** across 14 marketing areas and 44 channels, including 13 ad platforms. A playbook is a method your agent follows to write one document: the inputs to read, the steps and decisions, an output template and the checks to run before saving. See the [playbook catalog](docs/playbooks.md).
+- **89 playbooks** across 14 marketing areas and 46 channels, including 14 ad channels. A playbook is a method your agent follows to write one document: the inputs to read, the steps and decisions, an output template and the checks to run before saving. See the [playbook catalog](docs/playbooks.md).
 - **A local MCP server** with 15 tools. Claude Code or Codex starts it on your Mac over stdio. See the [tool reference](docs/mcp-tools.md).
 - **A browser workspace** for each brand, product or client, with its profile, imported files, runs and saved documents. Documents export as Markdown or CSV.
 

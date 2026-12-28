@@ -85,6 +85,6 @@ Your agent reads the data through your servers, and the playbook tells it what t
 
 ## When a plan spends money, contacts people or goes public
 
-30 playbooks end with an "If this happens" table: the signal to watch, what to do first, who decides and by when. When something does go wrong, the crisis response playbook covers complaint waves, outages, stockouts, wrong prices and ad account restrictions with severity levels, a pause list and statements. Your agent drafts the response. Pausing, posting and replying stay your steps.
+39 playbooks end with an "If this happens" table: the signal to watch, what to do first, who decides and by when. When something does go wrong, the crisis response playbook covers complaint waves, outages, stockouts, wrong prices and ad account restrictions with severity levels, a pause list and statements. Your agent drafts the response. Pausing, posting and replying stay your steps.
 
 See the full list in the [playbook catalog](playbooks.md).
